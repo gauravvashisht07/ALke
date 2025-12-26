@@ -4,6 +4,8 @@ import products from "@/data/products";
 import clients from "@/data/clients";
 import testimonials from "@/data/testimonials";
 import stats from "@/data/stats";
+import Image from "next/image";
+
 
 
 
@@ -113,46 +115,44 @@ export default function Home() {
           id="clients"
           className="w-full py-20 md:py-28 bg-white"
         >
-          <div className="max-w-7xl mx-auto px-6">
+          <div className="max-w-7xl mx-auto px-6 text-center">
 
-            {/* Heading */}
-            <h2 className="text-3xl md:text-4xl font-bold text-center">
-              Trusted by <span className="text-sky-600">Industry Leaders</span>
+            <h2 className="text-3xl md:text-4xl font-bold text-zinc-800">
+              Our <span className="text-sky-600">Customers</span>
             </h2>
 
-            {/* Subheading */}
-            <p className="mt-3 text-zinc-600 text-center max-w-2xl mx-auto">
-              We proudly serve industrial clients across manufacturing, energy,
-              infrastructure, and heavy industries.
+            <p className="mt-4 text-zinc-600 max-w-2xl mx-auto">
+              Trusted by industry-leading companies across manufacturing,
+              infrastructure, and energy sectors.
             </p>
 
-            {/* Clients Grid */}
-            <div className="mt-12 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6">
+            {/* Logo Pills */}
+            <div className="mt-14 flex flex-wrap justify-center gap-6">
               {clients.map((client) => (
                 <div
                   key={client.id}
                   className="
-            bg-zinc-50 border border-zinc-200
-            rounded-xl py-5 px-4
-            text-center text-zinc-700 font-medium
+            flex items-center justify-center
+            px-8 py-4
+            bg-white
+            border border-zinc-200
+            rounded-full
+            shadow-sm
             transition-all duration-300
-            hover:border-sky-400
-            hover:bg-white
             hover:shadow-md
+            hover:-translate-y-1
           "
                 >
-                  {client.name}
+                  <Image
+                    src={client.logo}
+                    alt={client.name}
+                    width={120}
+                    height={40}
+                    className="object-contain"
+                  />
                 </div>
               ))}
             </div>
-
-            {/* Trust Badge */}
-            <div className="mt-10 flex justify-center">
-              <div className="inline-flex items-center gap-2 bg-sky-50 text-sky-700 px-4 py-2 rounded-full text-sm font-medium">
-                ✔ Trusted by 150+ Industrial Clients
-              </div>
-            </div>
-
           </div>
         </section>
 
