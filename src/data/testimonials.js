@@ -1,19 +1,17 @@
 const testimonials = [
   {
     id: 1,
-    name: "Rakesh Sharma",
-    role: "Safety Manager, ABC Manufacturing",
-    rating: 5,
+    name: "Rohit Sharma",
+    role: "Safety Manager, Manufacturing Plant",
     message:
-      "ALKE Fire Protection provided excellent quality fire-retardant uniforms. Their service and delivery were professional and timely.",
+      "ALKE Fire Protection delivers reliable and certified fire safety gear. Their quality and timely delivery have helped us maintain strict safety standards.",
   },
   {
     id: 2,
     name: "Anita Verma",
-    role: "Operations Head, XYZ Industries",
-    rating: 5,
+    role: "Operations Head, Infrastructure Company",
     message:
-      "We trust ALKE Fire Protection for all our fire safety clothing requirements. Highly reliable and industry compliant.",
+      "We’ve been sourcing fire-retardant uniforms from ALKE for years. The durability and compliance have been consistently excellent.",
   },
 ];
 
