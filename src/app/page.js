@@ -1,6 +1,5 @@
 "use client";
 
-
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import products from "@/data/products";
@@ -9,11 +8,6 @@ import testimonials from "@/data/testimonials";
 import stats from "@/data/stats";
 import Image from "next/image";
 import { useState } from "react";
-
-
-
-
-
 
 
 export default function Home() {
@@ -28,10 +22,10 @@ export default function Home() {
         {/* ================= HERO SECTION ================= */}
         <section
           id="home"
-          className="w-full pt-28 pb-24 md:pt-36 md:pb-32 relative overflow-hidden bg-white"
+          className="w-full pt-16 pb-16 md:pt-24 md:pb-24 relative overflow-hidden bg-white"
         >
           {/* Decorative sky glow */}
-          <div className="absolute -top-20 -left-20 w-[360px] h-[360px] bg-sky-200/40 rounded-full blur-3xl"></div>
+          <div className="absolute -top-20 -left-20 w-90 h-90 bg-sky-200/40 rounded-full blur-3xl"></div>
 
           <div className="max-w-7xl mx-auto px-6 relative">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight tracking-tight text-zinc-900">
@@ -47,7 +41,7 @@ export default function Home() {
             </p>
 
             {/* CTA Buttons */}
-            <div className="mt-10 flex flex-col sm:flex-row gap-4 sm:gap-6 max-w-md">
+            <div className="mt-6 flex flex-col sm:flex-row gap-4 sm:gap-6 max-w-md">
               <a
                 href="#products"
                 className="w-full sm:w-auto text-center px-8 py-4 bg-sky-600 hover:bg-sky-700 text-white rounded-xl font-semibold transition"
@@ -68,10 +62,10 @@ export default function Home() {
 
 
         {/* ================= ABOUT SECTION ================= */}
-        <section id="about" className="w-full py-20 md:py-28 bg-zinc-50">
+        <section id="about" className="w-full py-12 md:py-16 bg-zinc-50">
           <div className="max-w-7xl mx-auto px-6">
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
 
               {/* Left Content */}
               <div>
@@ -79,13 +73,13 @@ export default function Home() {
                   About <span className="text-sky-600">ALKE Fire Protection</span>
                 </h2>
 
-                <p className="mt-6 text-zinc-600 leading-relaxed">
+                <p className="mt-4 text-zinc-600 leading-relaxed">
                   ALKE Fire Protection is a trusted manufacturer and supplier of
                   industrial fire safety products, serving clients across multiple
                   high-risk industries.
                 </p>
 
-                <p className="mt-4 text-zinc-600 leading-relaxed">
+                <p className="mt-3 text-zinc-600 leading-relaxed">
                   With years of experience, we deliver certified fire-retardant
                   uniforms, protective clothing, and safety solutions that meet
                   strict industrial standards.
@@ -133,11 +127,11 @@ export default function Home() {
 
 
         {/* ================= PRODUCTS SECTION ================= */}
-        <section id="products" className="w-full py-20 md:py-28 bg-white">
+        <section id="products" className="w-full py-12 md:py-16 bg-white">
           <div className="max-w-7xl mx-auto px-6">
 
             {/* Heading */}
-            <div className="text-center mb-14">
+            <div className="text-center mb-8">
               <h2 className="text-3xl md:text-4xl font-bold text-zinc-900">
                 Our <span className="text-sky-600">Products</span>
               </h2>
@@ -186,7 +180,7 @@ export default function Home() {
 
             {/* View All Button – MOBILE ONLY */}
             {!showAllProducts && products.length > 4 && (
-              <div className="mt-10 text-center lg:hidden">
+              <div className="mt-6 text-center lg:hidden">
                 <button
                   onClick={() => setShowAllProducts(true)}
                   className="px-8 py-4 bg-sky-600 text-white rounded-xl font-semibold hover:bg-sky-700 transition"
@@ -201,7 +195,7 @@ export default function Home() {
         {/* ================= CLIENTS SECTION ================= */}
         <section
           id="clients"
-          className="w-full py-20 md:py-28 bg-zinc-50"
+          className="w-full py-12 md:py-16 bg-zinc-50"
         >
           <div className="max-w-7xl mx-auto px-6 text-center">
 
@@ -209,7 +203,7 @@ export default function Home() {
               Our <span className="text-sky-600">Customers</span>
             </h2>
 
-            <p className="mt-4 text-zinc-600 max-w-2xl mx-auto">
+            <p className="mt-3 text-zinc-600 max-w-2xl mx-auto">
               Trusted by industry-leading companies across manufacturing,
               infrastructure, and energy sectors.
             </p>
@@ -217,7 +211,7 @@ export default function Home() {
             {/* Logos Grid */}
             <div
               className="
-        mt-14
+        mt-8
         grid grid-cols-2
         sm:grid-cols-3
         md:grid-cols-4
@@ -256,22 +250,22 @@ export default function Home() {
 
 
         {/* ================= TESTIMONIALS SECTION ================= */}
-        <section id="testimonials" className="w-full py-20 md:py-28 bg-zinc-50">
+        <section id="testimonials" className="w-full py-12 md:py-16 bg-zinc-50">
           <div className="max-w-7xl mx-auto px-6">
 
             {/* Heading */}
-            <div className="text-center mb-14">
+            <div className="text-center mb-8">
               <h2 className="text-3xl md:text-4xl font-bold text-zinc-900">
                 What Our <span className="text-sky-600">Clients Say</span>
               </h2>
-              <p className="mt-4 text-zinc-600 max-w-2xl mx-auto">
+              <p className="mt-3 text-zinc-600 max-w-2xl mx-auto">
                 Hear from our partners about reliability, safety standards,
                 and long-term collaboration.
               </p>
             </div>
 
             {/* Testimonials Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {testimonials.map((t) => (
                 <div
                   key={t.id}
@@ -312,15 +306,15 @@ export default function Home() {
 
 
         {/* ================= IMPACT / STATS SECTION ================= */}
-        <section id="impact" className="w-full py-20 md:py-28 bg-white">
+        <section id="impact" className="w-full py-12 md:py-16 bg-white">
           <div className="max-w-7xl mx-auto px-6">
 
             {/* Heading */}
-            <div className="text-center mb-14">
+            <div className="text-center mb-8">
               <h2 className="text-3xl md:text-4xl font-bold text-zinc-900">
                 Our <span className="text-sky-600">Impact</span>
               </h2>
-              <p className="mt-4 text-zinc-600 max-w-2xl mx-auto">
+              <p className="mt-3 text-zinc-600 max-w-2xl mx-auto">
                 Measurable results that reflect our commitment to safety,
                 quality, and long-term partnerships.
               </p>
@@ -380,13 +374,13 @@ export default function Home() {
 
 
         {/* ================= CONTACT SECTION ================= */}
-        <section id="contact" className="w-full py-20 md:py-32 bg-zinc-100">
+        <section id="contact" className="w-full py-12 md:py-16 bg-zinc-100">
           <div className="max-w-7xl mx-auto px-6">
-            <h2 className="text-3xl md:text-4xl font-bold mb-10 md:mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-6">
               Contact <span className="text-sky-600">Us</span>
             </h2>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Left */}
               <div>
                 <p className="text-zinc-600 mb-6 max-w-md">
