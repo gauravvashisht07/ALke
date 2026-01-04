@@ -9,9 +9,6 @@ import testimonials from "@/data/testimonials";
 import stats from "@/data/stats";
 import Image from "next/image";
 import { useState } from "react";
-import { motion } from "framer-motion";
-import HeroAnimation from "@/components/HeroAnimation";
-
 
 
 
@@ -22,7 +19,7 @@ import HeroAnimation from "@/components/HeroAnimation";
 export default function Home() {
   const [showAllProducts, setShowAllProducts] = useState(false);
   return (
-    
+
     <>
       <Navbar />
 
@@ -204,7 +201,7 @@ export default function Home() {
         {/* ================= CLIENTS SECTION ================= */}
         <section
           id="clients"
-          className="w-full py-20 md:py-28 bg-white"
+          className="w-full py-20 md:py-28 bg-zinc-50"
         >
           <div className="max-w-7xl mx-auto px-6 text-center">
 
@@ -217,35 +214,46 @@ export default function Home() {
               infrastructure, and energy sectors.
             </p>
 
-            {/* Logo Pills */}
-            <div className="mt-14 flex flex-wrap justify-center gap-6">
+            {/* Logos Grid */}
+            <div
+              className="
+        mt-14
+        grid grid-cols-2
+        sm:grid-cols-3
+        md:grid-cols-4
+        lg:grid-cols-5
+        gap-6
+      "
+            >
               {clients.map((client) => (
                 <div
                   key={client.id}
                   className="
-            flex items-center justify-center
-            px-8 py-4
+            h-28
             bg-white
             border border-zinc-200
-            rounded-full
+            rounded-2xl
+            flex items-center justify-center
             shadow-sm
             transition-all duration-300
             hover:shadow-md
-            hover:-translate-y-1
+            hover:scale-105
           "
                 >
                   <Image
                     src={client.logo}
                     alt={client.name}
                     width={120}
-                    height={40}
+                    height={60}
                     className="object-contain"
                   />
                 </div>
               ))}
             </div>
+
           </div>
         </section>
+
 
         {/* ================= TESTIMONIALS SECTION ================= */}
         <section id="testimonials" className="w-full py-20 md:py-28 bg-zinc-50">
